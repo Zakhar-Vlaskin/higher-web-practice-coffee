@@ -1,0 +1,80 @@
+:root {
+  /* Цвета */
+
+  --main-bg-color: #FFFFFF;
+  --mobile-menu-bg-color: #FFF6E9;
+  --main-text-color: #0B0B0B;
+  --accent-color: #1E40FF;
+  --accent-hover-color: rgb(30 64 255 /0.8);
+  --light-accent-color: rgb(30 64 255 /0.1);
+  --line-color: #EADFCC;
+  --grid-line-color: rgb(234 223 204/ 0.2);
+
+  /* Шрифты */
+
+  --title-font: Unbounded;
+  --main-text-font: Manrope;
+  --captions-font: 'IBM Plex Mono';
+
+  /* Размеры шрифтов */
+
+  --h1-font-size: 64px;
+  --h2-font-size: 40px;
+  --h3-font-size: 28px;
+
+  --body-font-size: 16px;
+  --small-font-size: 14px;
+  --button-font-size: 14px;
+
+  --label-font-size: 12px;
+  --meta-font-size: 14px;
+
+  /* Межстрочные интервалы */
+
+  --h1-line-height: 64px;
+  --h2-line-height: 44px;
+  --h3-line-height: 32px;
+
+  --body-line-height: 24px;
+  --small-line-height: 20px;
+  --button-line-height: 16px;
+
+  --label-line-height: 16px;
+  --meta-line-height: 18px;
+
+  /* Насыщенность шрифтов */
+
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+
+  /* Межбуквенные интервалы */
+
+  --button-letter-spacing: 0.002em;
+  --label-letter-spacing: 0.02em;
+
+  /* Радиусы */
+
+  --radius-small: 12px;
+  --radius-large: 16px;
+  --radius-pill: 999px; /* Форма таблетки */
+
+  /* Отступы */
+
+  --spacing-xs: 8px;
+  --spacing-sm: 12px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --spacing-2xl: 48px;
+  --spacing-3xl: 64px;
+  --spacing-4xl: 96px;
+
+  /* Толщина линий */
+
+  --line-width-thin: 1.5px;
+  --line-width-medium: 2px;
+  --line-width-thick: 3px;
+}

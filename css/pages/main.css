@@ -1,0 +1,252 @@
+@import '../global.css';
+@import '../components/button.css';
+@import '../components/card.css';
+@import '../components/product-card.css';
+@import '../components/parameters.css';
+@import '../components/accordion.css';
+
+body {
+  overflow-x: clip;
+}
+
+.main {
+  --section-spacing: var(--spacing-3xl);
+
+  display: flex;
+  flex-direction: column;
+}
+
+/* Между секциями складываются два отступа, после Hero и перед подвалом остаётся один. */
+.benefits,
+.hits,
+.about,
+.faq {
+  margin-block: var(--section-spacing);
+}
+
+.hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 800px;
+}
+
+.hero__text-container {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: center;
+  gap: var(--spacing-lg);
+}
+
+.hero__subtitle {
+  max-width: 400px;
+}
+
+.hero__button {
+  border: none;
+  padding: 18px 21.5px;
+}
+
+.hero__img {
+  /* При сужении окна с 1440 до 1200 px каждое боковое поле теряет до 120 px. */
+  --image-shift: clamp(0px, (1440px - 100vw) / 2, 120px);
+
+  width: calc(1006px - var(--image-shift));
+  position: absolute;
+  top: calc(-155px + var(--image-shift) / 2);
+  right: calc(-257px + var(--image-shift));
+  z-index: -1;
+}
+
+/* ------------------- Блок benefits -------------------------------- */
+
+.benefits__list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-lg);
+  margin-top: var(--spacing-lg);
+}
+
+/* ------------------ Блок Хиты Недели ----------------- */
+
+.hits__title {
+  margin-bottom: var(--spacing-lg);
+}
+
+.hits__list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--spacing-lg);
+}
+
+/* Разные поля исходных фото компенсируем внутри области высотой 298px. */
+.hits .product-card__image--cappuccino {
+  padding-block: 57px;
+}
+
+.hits .product-card__image--flat-white {
+  padding-block: 35px;
+}
+
+.hits .product-card__image--filter {
+  padding-block: 38px;
+}
+
+.hits .product-card__image--americano {
+  padding-block: 52px;
+}
+
+/* ------------------ Блок О НАС ----------------- */
+
+.about {
+  display: flex;
+  gap: var(--spacing-lg);
+}
+
+.about__info {
+  flex-grow: 1;
+}
+
+.about__title {
+  margin-bottom: var(--spacing-lg);
+}
+
+.about__description {
+  margin-bottom: var(--spacing-lg);
+}
+
+.about__img {
+  object-fit: contain;
+  border: 1px solid var(--accent-color);
+  padding: 1px var(--spacing-md);
+  flex-basis: 461px;
+  flex-shrink: 0;
+  min-width: 0;
+}
+
+/* ------------------ Блок FAQ ----------------- */
+
+.faq__title {
+  margin-bottom: var(--spacing-lg);
+}
+
+/* На планшете */
+@media (width < 1200px) {
+  .main {
+    --section-spacing: var(--spacing-2xl);
+  }
+
+  /* ------- HERO ---------- */
+
+  .hero {
+    min-height: 620px;
+  }
+
+  .hero__img {
+    /* Белые поля картинки заходят на 50px в колонку текста и на 16px в отступ страницы. */
+    position: static;
+    width: 418px;
+    max-width: calc(50% + 66px);
+    margin-inline: -50px -16px;
+    translate: 0 14px;
+  }
+
+  .hero__button {
+    padding: 14px 23.5px;
+  }
+
+  /* -------- Блок benefits на планшете ----------- */
+
+  .benefits__list {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-md);
+    margin-top: 20px;
+  }
+
+  /* ------------------ Блок Хиты Недели на планщете ----------------- */
+
+  .hits__list {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-md);
+  }
+
+  .hits__title {
+    margin-bottom: 20px;
+  }
+
+  /* ------------------ Блок О нас на планщете ----------------- */
+
+  .about {
+    gap: var(--spacing-md);
+  }
+
+  .about__img {
+    flex-basis: 254px;
+  }
+
+  /* ------------------ Блок FAQ ----------------- */
+
+  .faq__title {
+    margin-bottom: 20px;
+  }
+}
+
+/* На телефоне */
+@media (width < 704px) {
+  /* ------- HERO ---------- */
+
+  .hero__text-container {
+    gap: var(--spacing-md);
+    padding-top: var(--spacing-xl);
+  }
+
+  .hero {
+    flex-direction: column;
+    min-height: 560px;
+  }
+
+  .hero__img {
+    width: 100%;
+    max-width: 328px;
+    margin-inline: 0;
+    translate: 0 -29px;
+  }
+
+  /* -------- Блок benefits на телефоне ----------- */
+
+  .benefits {
+    margin-top: var(--spacing-xl);
+  }
+
+  .benefits__list {
+    grid-template-columns: 1fr;
+    margin-top: var(--spacing-md);
+  }
+
+  /* ------------------ Блок Хиты Недели на телефоне ----------------- */
+
+  .hits {
+    margin-block: calc(var(--section-spacing) + 4px) calc(var(--section-spacing) + 20px);
+  }
+
+  .hits__list {
+    grid-template-columns: 1fr;
+  }
+
+  .hits__title {
+    margin-bottom: var(--spacing-md);
+  }
+
+  /* ------------- Блок о нас на телефоне ------------ */
+
+  .about {
+    flex-direction: column;
+    gap: var(--spacing-md);
+  }
+
+  .about__img {
+    min-height: 0;
+    flex-basis: 148px;
+  }
+}

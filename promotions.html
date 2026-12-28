@@ -1,14 +1,136 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
   <head>
     <meta charset="UTF-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Акции</title>
-    <link
-      rel="stylesheet"
-      href="./css/pages/promotions.css" />
+    <link rel="stylesheet" href="./css/pages/promotions.css" />
   </head>
-  <body></body>
+  <body>
+    <header class="header">
+      <a href="./index.html" class="header__logo">
+        <img src="./assets/icon/logo.svg" alt="Такт-кофе — главная страница" />
+      </a>
+      <nav class="header__nav">
+        <button
+          class="header__menu-toggle"
+          aria-controls="header__list"
+          type="button"
+          aria-label="Меню"
+          aria-expanded="false"
+        >
+          <img
+            src="./assets/icon/menu__icon.svg"
+            alt=""
+            class="header__menu-toggle-icon header__menu-toggle-icon--open"
+          />
+          <img
+            src="./assets/icon/close.svg"
+            alt=""
+            class="header__menu-toggle-icon header__menu-toggle-icon--close"
+          />
+        </button>
+        <ul class="header__list" id="header__list">
+          <li class="header__item header__item--mobile">
+            <a href="./index.html" class="header__link">Главная</a>
+          </li>
+          <li class="header__item">
+            <a href="./menu.html" class="header__link">Меню</a>
+          </li>
+          <li class="header__item header__item--active">
+            <a aria-current="page" href="./promotions.html" class="header__link">Акции</a>
+          </li>
+          <li class="header__item">
+            <a href="./contacts.html" class="header__link">Контакты</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main class="main">
+      <section class="promotions">
+        <h1 class="promotions__title">Акции</h1>
+        <div class="carousel">
+          <button
+            class="carousel__button carousel__button--previous"
+            type="button"
+            aria-label="Предыдущая акция"
+          >
+            <img
+              class="carousel__icon carousel__icon--left"
+              src="./assets/icon/open accordion.svg"
+              alt=""
+            />
+          </button>
+
+          <ul class="carousel__slides">
+            <li class="carousel__slide promotion carousel__slide--active">
+              <img class="promotion__image" src="./assets/images/promotion 1.jpg" alt="" />
+              <div class="promotion__info">
+                <h2 class="promotion__title">Утренний темп −20%</h2>
+                <p class="promotion__description">по будням 8:00–11:00 на эспрессо-бар.</p>
+              </div>
+            </li>
+            <li class="carousel__slide promotion">
+              <img class="promotion__image" src="./assets/images/promotion 2.jpg" alt="" />
+              <div class="promotion__info">
+                <h2 class="promotion__title">Колдбрю «Вишня» 2-за-1</h2>
+                <p class="promotion__description">по пятницам, до 17:00.</p>
+              </div>
+            </li>
+            <li class="carousel__slide promotion">
+              <img class="promotion__image" src="./assets/images/promotion 3.jpg" alt="" />
+              <div class="promotion__info">
+                <h2 class="promotion__title">Свой стакан −10 ₽</h2>
+                <p class="promotion__description">каждый день.</p>
+              </div>
+            </li>
+          </ul>
+          <ul class="carousel__indicators" aria-label="Выбор акции">
+            <li>
+              <button
+                class="carousel__indicator carousel__indicator--active"
+                type="button"
+                aria-label="Показать акцию «Утренний темп −20%»"
+                aria-current="true"
+              ></button>
+            </li>
+            <li>
+              <button
+                class="carousel__indicator"
+                type="button"
+                aria-label="Показать акцию «Колдбрю „Вишня“ 2-за-1»"
+              ></button>
+            </li>
+            <li>
+              <button
+                class="carousel__indicator"
+                type="button"
+                aria-label="Показать акцию «Свой стакан −10 ₽»"
+              ></button>
+            </li>
+          </ul>
+          <button
+            class="carousel__button carousel__button--next"
+            type="button"
+            aria-label="Следующая акция"
+          >
+            <img
+              class="carousel__icon carousel__icon--right"
+              src="./assets/icon/open accordion.svg"
+              alt=""
+            />
+          </button>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <ul class="footer__list">
+        <li class="footer__item">Адреса/часы</li>
+        <li class="footer__item">Быстрые ссылки</li>
+        <li class="footer__item">Копирайт</li>
+      </ul>
+    </footer>
+    <script src="./js/components/header.js"></script>
+    <script src="./js/components/carousel.js"></script>
+  </body>
 </html>

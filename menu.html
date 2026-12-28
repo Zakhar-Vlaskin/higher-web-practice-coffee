@@ -1,14 +1,252 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
   <head>
     <meta charset="UTF-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Меню</title>
-    <link
-      rel="stylesheet"
-      href="./css/pages/menu.css" />
+    <link rel="stylesheet" href="./css/pages/menu.css" />
   </head>
-  <body></body>
+  <body>
+    <header class="header">
+      <a href="./index.html" class="header__logo">
+        <img src="./assets/icon/logo.svg" alt="Такт-кофе — главная страница" />
+      </a>
+      <nav class="header__nav">
+        <button
+          class="header__menu-toggle"
+          aria-controls="header__list"
+          type="button"
+          aria-label="Меню"
+          aria-expanded="false"
+        >
+          <img
+            src="./assets/icon/menu__icon.svg"
+            alt=""
+            class="header__menu-toggle-icon header__menu-toggle-icon--open"
+          />
+          <img
+            src="./assets/icon/close.svg"
+            alt=""
+            class="header__menu-toggle-icon header__menu-toggle-icon--close"
+          />
+        </button>
+        <ul class="header__list" id="header__list">
+          <li class="header__item header__item--mobile">
+            <a href="./index.html" class="header__link">Главная</a>
+          </li>
+          <li class="header__item header__item--active">
+            <a aria-current="page" href="./menu.html" class="header__link">Меню</a>
+          </li>
+          <li class="header__item">
+            <a href="./promotions.html" class="header__link">Акции</a>
+          </li>
+          <li class="header__item">
+            <a href="./contacts.html" class="header__link">Контакты</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main class="main">
+      <h1 class="main__title">Меню</h1>
+      <nav class="menu-nav" aria-label="Категории меню">
+        <ul class="menu-nav__list">
+          <li class="menu-nav__item">
+            <a class="menu-nav__link" href="#espresso-bar">Эспрессо-бар</a>
+          </li>
+          <li class="menu-nav__item">
+            <a class="menu-nav__link" href="#filter">Фильтр</a>
+          </li>
+          <li class="menu-nav__item">
+            <a class="menu-nav__link" href="#signature">Авторские</a>
+          </li>
+          <li class="menu-nav__item">
+            <a class="menu-nav__link" href="#cold">Холодные</a>
+          </li>
+        </ul>
+      </nav>
+
+      <section class="menu-category" id="espresso-bar">
+        <h2 class="menu-category__title">Эспрессо-бар</h2>
+        <ul class="menu-category__list">
+          <li class="product-card">
+            <img class="product-card__image" src="./assets/images/Espresso.jpg" alt="Эспрессо" />
+            <div class="product-card__info">
+              <h3 class="product-card__title">Эспрессо</h3>
+              <p class="product-card__volume">Арабика 100%; 30 мл</p>
+            </div>
+            <p class="product-card__price">150 ₽</p>
+            <ul class="parameters">
+              <li class="parameters__item">FYIELD 36 g</li>
+              <li class="parameters__item">RATIO 1:2</li>
+              <li class="parameters__item">TEMP 93 °C</li>
+            </ul>
+          </li>
+          <li class="product-card">
+            <img class="product-card__image" src="./assets/images/Americano.jpg" alt="Американо" />
+            <div class="product-card__info">
+              <h3 class="product-card__title">Американо</h3>
+              <p class="product-card__volume">S 200 мл · M 300 · L 400</p>
+            </div>
+            <p class="product-card__price">S — 230 ₽ · M–260 ₽ · L–290 ₽</p>
+            <ul class="parameters">
+              <li class="parameters__item">ESP 18 g</li>
+              <li class="parameters__item">WATER 180–320 ml</li>
+            </ul>
+          </li>
+          <li class="product-card">
+            <img class="product-card__image" src="./assets/images/Cappuccino.jpg" alt="Капучино" />
+            <div class="product-card__info">
+              <h3 class="product-card__title">Капучино</h3>
+              <p class="product-card__volume">S 200 мл · M 300 · L 400</p>
+            </div>
+            <p class="product-card__price">S 230 ₽ · M 260 ₽ · L 290 ₽</p>
+            <ul class="parameters">
+              <li class="parameters__item">DOSE 18 g</li>
+              <li class="parameters__item">YIELD 36 g</li>
+            </ul>
+          </li>
+          <li class="product-card">
+            <img class="product-card__image" src="./assets/images/Flat white.jpg" alt="Флэт уайт" />
+            <div class="product-card__info">
+              <h3 class="product-card__title">Флэт уайт</h3>
+              <p class="product-card__volume">250 мл</p>
+            </div>
+            <p class="product-card__price">250 ₽</p>
+            <ul class="parameters">
+              <li class="parameters__item">DOSE 18 g</li>
+              <li class="parameters__item">YIELD 36 g</li>
+              <li class="parameters__item">MICROFOAM</li>
+            </ul>
+          </li>
+        </ul>
+      </section>
+
+      <section class="menu-category" id="filter">
+        <h2 class="menu-category__title">Фильтр</h2>
+        <ul class="menu-category__list">
+          <li class="product-card">
+            <img
+              class="product-card__image"
+              src="./assets/images/Filter coffee.jpg"
+              alt="Фильтр-кофе"
+            />
+            <div class="product-card__info">
+              <h3 class="product-card__title">Фильтр-кофе</h3>
+              <p class="product-card__volume">300 мл</p>
+            </div>
+            <p class="product-card__price">220 ₽</p>
+            <ul class="parameters">
+              <li class="parameters__item">RATIO 1:16</li>
+              <li class="parameters__item">TEMP 92 °C</li>
+              <li class="parameters__item">BREW 2:30</li>
+            </ul>
+          </li>
+          <li class="product-card">
+            <img
+              class="product-card__image product-card__image--v60"
+              src="./assets/images/V60.jpg"
+              alt="V60"
+            />
+            <div class="product-card__info">
+              <h3 class="product-card__title">V60</h3>
+              <p class="product-card__volume">300 мл</p>
+            </div>
+            <p class="product-card__price">260 ₽</p>
+            <ul class="parameters">
+              <li class="parameters__item">DOSE 18 g</li>
+              <li class="parameters__item">POUR 3</li>
+              <li class="parameters__item">BLOOM 30 s</li>
+            </ul>
+          </li>
+        </ul>
+      </section>
+
+      <section class="menu-category" id="signature">
+        <h2 class="menu-category__title">Авторские</h2>
+        <ul class="menu-category__list">
+          <li class="product-card">
+            <img
+              class="product-card__image"
+              src="./assets/images/Espresso Tonic.jpg"
+              alt="Эспрессо-тоник"
+            />
+            <div class="product-card__info">
+              <h3 class="product-card__title">Эспрессо-тоник</h3>
+              <p class="product-card__volume">300 мл</p>
+            </div>
+            <p class="product-card__price">290 ₽</p>
+            <ul class="parameters">
+              <li class="parameters__item">ESP 18 g</li>
+              <li class="parameters__item">TONIC 200 ml</li>
+              <li class="parameters__item">ICE</li>
+            </ul>
+          </li>
+          <li class="product-card">
+            <img
+              class="product-card__image"
+              src="./assets/images/Vanilla Raf.jpg"
+              alt="Раф ваниль"
+            />
+            <div class="product-card__info">
+              <h3 class="product-card__title">Раф ваниль</h3>
+              <p class="product-card__volume">300 мл</p>
+            </div>
+            <p class="product-card__price">320 ₽</p>
+            <ul class="parameters">
+              <li class="parameters__item">ESP 18 g</li>
+              <li class="parameters__item">MILK 200 ml</li>
+              <li class="parameters__item">SYRUP 10 ml</li>
+            </ul>
+          </li>
+        </ul>
+      </section>
+
+      <section class="menu-category" id="cold">
+        <h2 class="menu-category__title">Холодные</h2>
+        <ul class="menu-category__list">
+          <li class="product-card">
+            <img
+              class="product-card__image product-card__image--cold-brew"
+              src="./assets/images/Cherry Cold Brew.jpg"
+              alt="Колдбрю «Вишня»"
+            />
+            <div class="product-card__info">
+              <h3 class="product-card__title">Колдбрю «Вишня»</h3>
+              <p class="product-card__volume">250 мл</p>
+            </div>
+            <p class="product-card__price">330 ₽</p>
+            <ul class="parameters">
+              <li class="parameters__item">BREW 12 h</li>
+              <li class="parameters__item">BOTTLE 250 ml</li>
+              <li class="parameters__item">CHERRY</li>
+            </ul>
+          </li>
+          <li class="product-card">
+            <img
+              class="product-card__image product-card__image--matcha"
+              src="./assets/images/Matcha latte.jpg"
+              alt="Матча латте"
+            />
+            <div class="product-card__info">
+              <h3 class="product-card__title">Матча латте</h3>
+              <p class="product-card__volume">300 мл</p>
+            </div>
+            <p class="product-card__price">310 ₽</p>
+            <ul class="parameters">
+              <li class="parameters__item">MATCHA 2 g</li>
+              <li class="parameters__item">MILK 200 ml</li>
+            </ul>
+          </li>
+        </ul>
+      </section>
+    </main>
+    <footer class="footer">
+      <ul class="footer__list">
+        <li class="footer__item">Адреса/часы</li>
+        <li class="footer__item">Быстрые ссылки</li>
+        <li class="footer__item">Копирайт</li>
+      </ul>
+    </footer>
+    <script src="./js/components/header.js"></script>
+  </body>
 </html>

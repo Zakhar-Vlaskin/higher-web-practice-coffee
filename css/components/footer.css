@@ -1,0 +1,33 @@
+.footer {
+  background-color: var(--accent-color);
+  color: var(--main-bg-color);
+  font-size: var(--small-font-size);
+  line-height: var(--small-line-height);
+}
+
+.footer__list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  place-items: center;
+  padding: var(--spacing-3xl) 0;
+  gap: var(--spacing-lg);
+}
+
+/* На планшете */
+@media (width < 1200px) {
+  .footer__list {
+    padding: var(--spacing-2xl) 0;
+    gap: var(--spacing-md);
+  }
+}
+
+/* На телефоне */
+@media (width < 704px) {
+  .footer__list {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: var(--spacing-xl) 0;
+  }
+}

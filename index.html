@@ -1,14 +1,327 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
   <head>
     <meta charset="UTF-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Такт-кофе</title>
-    <link
-      rel="stylesheet"
-      href="./css/pages/main.css" />
+    <link rel="stylesheet" href="./css/pages/main.css" />
   </head>
-  <body></body>
+  <body>
+    <header class="header">
+      <a href="./index.html" class="header__logo">
+        <img src="./assets/icon/logo.svg" alt="Такт-кофе — главная страница" />
+      </a>
+      <nav class="header__nav">
+        <button
+          class="header__menu-toggle"
+          aria-controls="header__list"
+          type="button"
+          aria-label="Меню"
+          aria-expanded="false"
+        >
+          <img
+            src="./assets/icon/menu__icon.svg"
+            alt=""
+            class="header__menu-toggle-icon header__menu-toggle-icon--open"
+          />
+          <img
+            src="./assets/icon/close.svg"
+            alt=""
+            class="header__menu-toggle-icon header__menu-toggle-icon--close"
+          />
+        </button>
+        <ul class="header__list" id="header__list">
+          <li class="header__item header__item--mobile header__item--active">
+            <a aria-current="page" href="./index.html" class="header__link">Главная</a>
+          </li>
+          <li class="header__item">
+            <a href="./menu.html" class="header__link">Меню</a>
+          </li>
+          <li class="header__item">
+            <a href="./promotions.html" class="header__link">Акции</a>
+          </li>
+          <li class="header__item">
+            <a href="./contacts.html" class="header__link">Контакты</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main class="main">
+      <section class="hero">
+        <div class="hero__text-container">
+          <h1 class="hero__title">Такт-кофе</h1>
+          <h2 class="hero__subtitle">Экстракция под метроном.</h2>
+          <a href="./menu.html" class="button hero__button">Выбрать напиток</a>
+        </div>
+        <img class="hero__img" src="./assets/images/Untitled-1 1.jpg" alt="" />
+      </section>
+
+      <section class="benefits">
+        <h2 class="benefits__title">Почему к нам</h2>
+        <ul class="benefits__list">
+          <li class="card">
+            <img class="card__image" src="./assets/images/Why choose us 1.jpg" alt="" />
+            <div class="card__content">
+              <h3 class="card__title">Спецификация стабильности</h3>
+              <p class="card__description">Калибруем помол и рецепты дважды в день.</p>
+            </div>
+          </li>
+          <li class="card">
+            <img class="card__image" src="./assets/images/Why choose us 2.jpg" alt="" />
+            <div class="card__content">
+              <h3 class="card__title">Малые партии обжарки</h3>
+              <p class="card__description">
+                Обновляем зёрна еженедельно, ведём профили и даты. Без «усталого» кофе.
+              </p>
+            </div>
+          </li>
+          <li class="card">
+            <img class="card__image" src="./assets/images/Why choose us 3.jpg" alt="" />
+            <div class="card__content">
+              <h3 class="card__title">Темп обслуживания</h3>
+              <p class="card__description">
+                Утренний поток отрабатываем по регламенту. Средняя выдача — до 5 минут, чек-лист на
+                баре.
+              </p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Секция Хиты недели -->
+      <section class="hits">
+        <h2 class="hits__title">Хиты недели</h2>
+        <ul class="hits__list">
+          <li class="product-card">
+            <img
+              class="product-card__image product-card__image--cappuccino"
+              src="./assets/images/Cappuccino.jpg"
+              alt="Капучино"
+            />
+            <div class="product-card__info">
+              <h3 class="product-card__title">Капучино</h3>
+              <p class="product-card__volume">S 200 мл · M 300 · L 400</p>
+            </div>
+            <ul class="parameters">
+              <li class="parameters__item">DOSE 18 g</li>
+              <li class="parameters__item">YIELD 36 g</li>
+            </ul>
+          </li>
+          <li class="product-card">
+            <img
+              class="product-card__image product-card__image--flat-white"
+              src="./assets/images/Flat white.jpg"
+              alt="Флэт уайт"
+            />
+            <div class="product-card__info">
+              <h3 class="product-card__title">Флэт уайт</h3>
+              <p class="product-card__volume">250 мл</p>
+            </div>
+            <ul class="parameters">
+              <li class="parameters__item">DOSE 18 g</li>
+              <li class="parameters__item">YIELD 36 g</li>
+              <li class="parameters__item">MICROFOAM</li>
+            </ul>
+          </li>
+          <li class="product-card">
+            <img
+              class="product-card__image product-card__image--filter"
+              src="./assets/images/Filter coffee.jpg"
+              alt="Фильтр"
+            />
+            <div class="product-card__info">
+              <h3 class="product-card__title">Фильтр</h3>
+              <p class="product-card__volume">300 мл</p>
+            </div>
+            <ul class="parameters">
+              <li class="parameters__item">RATIO 1:16</li>
+              <li class="parameters__item">TEMP 92 °C</li>
+              <li class="parameters__item">BREW 2:30</li>
+            </ul>
+          </li>
+          <li class="product-card">
+            <img
+              class="product-card__image product-card__image--americano"
+              src="./assets/images/Americano.jpg"
+              alt="Американо"
+            />
+            <div class="product-card__info">
+              <h3 class="product-card__title">Американо</h3>
+              <p class="product-card__volume">S 200 мл · M 300 · L 400</p>
+            </div>
+            <ul class="parameters">
+              <li class="parameters__item">ESP 18 g</li>
+              <li class="parameters__item">WATER 180–320 ml</li>
+            </ul>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Секция О Нас -->
+      <section class="about">
+        <div class="about__info">
+          <h2 class="about__title">О нас</h2>
+          <p class="about__description">
+            Мы относимся к приготовлению как к инженерной задаче: измеряем, записываем, повторяем.
+            В каждой карте напитка — доза, выход, температура и время. Журнал варок хранится рядом
+            с гриндером, а профили обжарки — на стенде.
+          </p>
+          <p class="about__description">
+            Нам важна прозрачность. Мы обжариваем малыми партиями, помечаем даты и не держим кофе
+            дольше срока. Меню короткое, а бариста объяснит любой шаг. Если вы любите
+            вариативность — подберём режим под ваш темп.
+          </p>
+          <ul class="parameters parameters--about">
+            <li class="parameters__item">SCA 82+</li>
+            <li class="parameters__item">OPEN RECIPES</li>
+            <li class="parameters__item">BREW LOG</li>
+            <li class="parameters__item">SMALL BATCH</li>
+          </ul>
+        </div>
+        <img class="about__img" src="./assets/images/about.jpg" alt="" />
+      </section>
+
+      <!-- Блок Ответы на вопросы -->
+      <section class="faq">
+        <h2 class="faq__title">Ответы на вопросы</h2>
+        <div class="accordion">
+          <div class="accordion__item">
+            <button
+              id="accordion__button--1"
+              class="accordion__button"
+              type="button"
+              aria-expanded="false"
+              aria-controls="accordion__panel--1"
+            >
+              Альтернативное молоко есть?
+              <img class="accordion__icon" src="./assets/icon/open accordion.svg" alt="" />
+            </button>
+            <div
+              role="region"
+              id="accordion__panel--1"
+              class="accordion__panel"
+              aria-labelledby="accordion__button--1"
+              inert
+            >
+              <p class="accordion__answer">Овсяное +30 ₽, кокос/миндаль +40 ₽.</p>
+            </div>
+          </div>
+          <div class="accordion__item">
+            <button
+              id="accordion__button--2"
+              class="accordion__button"
+              type="button"
+              aria-expanded="false"
+              aria-controls="accordion__panel--2"
+            >
+              Можно с собакой?
+              <img class="accordion__icon" src="./assets/icon/open accordion.svg" alt="" />
+            </button>
+            <div
+              role="region"
+              id="accordion__panel--2"
+              class="accordion__panel"
+              aria-labelledby="accordion__button--2"
+              inert
+            >
+              <p class="accordion__answer">Да, вода и миска у стойки.</p>
+            </div>
+          </div>
+          <div class="accordion__item">
+            <button
+              id="accordion__button--3"
+              class="accordion__button"
+              type="button"
+              aria-expanded="false"
+              aria-controls="accordion__panel--3"
+            >
+              Работа с ноутбуком?
+              <img class="accordion__icon" src="./assets/icon/open accordion.svg" alt="" />
+            </button>
+            <div
+              role="region"
+              id="accordion__panel--3"
+              class="accordion__panel"
+              aria-labelledby="accordion__button--3"
+              inert
+            >
+              <p class="accordion__answer">Да, розетки у стены, Wi-Fi открыт.</p>
+            </div>
+          </div>
+          <div class="accordion__item">
+            <button
+              id="accordion__button--4"
+              class="accordion__button"
+              type="button"
+              aria-expanded="false"
+              aria-controls="accordion__panel--4"
+            >
+              Громко ли у нас?
+              <img class="accordion__icon" src="./assets/icon/open accordion.svg" alt="" />
+            </button>
+            <div
+              role="region"
+              id="accordion__panel--4"
+              class="accordion__panel"
+              aria-labelledby="accordion__button--4"
+              inert
+            >
+              <p class="accordion__answer">С 8:00 до 11:00 тише, после — город в темпе.</p>
+            </div>
+          </div>
+          <div class="accordion__item">
+            <button
+              id="accordion__button--5"
+              class="accordion__button"
+              type="button"
+              aria-expanded="false"
+              aria-controls="accordion__panel--5"
+            >
+              Свой стакан?
+              <img class="accordion__icon" src="./assets/icon/open accordion.svg" alt="" />
+            </button>
+            <div
+              role="region"
+              id="accordion__panel--5"
+              class="accordion__panel"
+              aria-labelledby="accordion__button--5"
+              inert
+            >
+              <p class="accordion__answer">−10 ₽ и спасибо планете.</p>
+            </div>
+          </div>
+          <div class="accordion__item">
+            <button
+              id="accordion__button--6"
+              class="accordion__button"
+              type="button"
+              aria-expanded="false"
+              aria-controls="accordion__panel--6"
+            >
+              Оплата?
+              <img class="accordion__icon" src="./assets/icon/open accordion.svg" alt="" />
+            </button>
+            <div
+              role="region"
+              id="accordion__panel--6"
+              class="accordion__panel"
+              aria-labelledby="accordion__button--6"
+              inert
+            >
+              <p class="accordion__answer">Карта/QR/наличные.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <ul class="footer__list">
+        <li class="footer__item">Адреса/часы</li>
+        <li class="footer__item">Быстрые ссылки</li>
+        <li class="footer__item">Копирайт</li>
+      </ul>
+    </footer>
+    <script src="./js/components/header.js"></script>
+    <script src="./js/components/accordion.js"></script>
+  </body>
 </html>

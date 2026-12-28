@@ -1,0 +1,50 @@
+.accordion {
+  border: 1px solid var(--accent-color);
+}
+
+.accordion__item {
+  border: 1px solid var(--accent-color);
+}
+
+.accordion__button {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line-color);
+  padding: var(--spacing-md);
+  text-align: left;
+  align-items: center;
+}
+
+.accordion__icon {
+  width: 24px;
+  height: 24px;
+  transition: transform 0.3s ease;
+}
+
+@media (hover: hover) {
+  .accordion__button:hover {
+    background-color: var(--accent-hover-color);
+    color: var(--main-bg-color);
+  }
+
+  .accordion__button:hover .accordion__icon {
+    filter: brightness(0) invert(1);
+  }
+}
+
+.accordion__panel {
+  font-size: var(--small-font-size);
+  line-height: var(--small-line-height);
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+
+.accordion__button[aria-expanded="true"] .accordion__icon {
+  transform: rotate(180deg);
+}
+
+.accordion__answer {
+  padding: var(--spacing-sm) var(--spacing-md);
+}

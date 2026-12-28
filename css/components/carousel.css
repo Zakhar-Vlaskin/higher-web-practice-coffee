@@ -1,0 +1,130 @@
+.carousel {
+  position: relative;
+  margin: var(--spacing-lg) 0 var(--spacing-3xl);
+  display: flex;
+  gap: var(--spacing-sm);
+}
+
+.carousel__button {
+  flex-shrink: 0;
+  flex-basis: 24px;
+}
+
+.carousel__icon {
+  object-fit: contain;
+}
+
+.carousel__icon--left {
+  transform: rotate(90deg);
+}
+
+.carousel__icon--right {
+  transform: rotate(-90deg);
+}
+
+.carousel__slides {
+  flex-grow: 1;
+}
+
+.carousel__slide {
+  border: 1px solid var(--accent-color);
+  display: none;
+}
+
+.carousel__slide--active {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.promotion__image {
+  object-fit: contain;
+  height: 304px;
+}
+
+.carousel__indicators {
+  position: absolute;
+  display: flex;
+  gap: var(--spacing-xs);
+  bottom: var(--spacing-md);
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.carousel__indicator {
+  display: block;
+  width: 40px;
+  /* Отступы увеличивают область нажатия, сохраняя высоту полоски 8px. */
+  height: var(--spacing-xl);
+  padding-block: var(--spacing-sm);
+  background-clip: content-box;
+  background-color: var(--light-accent-color);
+}
+
+.carousel__indicator--active {
+  background-color: var(--accent-color);
+}
+
+@media (hover: hover) {
+  .carousel__button:hover .carousel__icon {
+    background-color: var(--light-accent-color);
+    border-radius: var(--radius-pill);
+    box-shadow: 0 0 0 var(--spacing-xs) var(--light-accent-color);
+  }
+
+  .carousel__indicator:hover {
+    background-color: color-mix(in srgb, var(--accent-color) 45%, transparent);
+  }
+
+  .carousel__indicator--active:hover {
+    background-color: var(--accent-hover-color);
+  }
+}
+
+.promotion__info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  width: 100%;
+  padding-block: calc(var(--spacing-sm) - 1px) var(--spacing-2xl);
+  padding-inline: calc(var(--spacing-md) - 1px);
+  border-top: 1px solid var(--line-color);
+  text-align: center;
+}
+
+@media (width < 1200px) {
+  .carousel {
+    margin: 20px 0 var(--spacing-2xl);
+  }
+
+  .promotion__image {
+    height: 314px;
+  }
+}
+
+@media (width < 704px) {
+  .carousel {
+    margin: var(--spacing-md) 0 var(--spacing-xl);
+  }
+
+  .carousel__button {
+    display: none;
+  }
+
+  .promotion__image {
+    height: 124px;
+  }
+
+  .promotion__info {
+    min-height: 160px;
+    text-align: left;
+  }
+}
+
+@media (width < 360px) {
+  .promotion__info {
+    /* На узких экранах заголовок акции может занять три строки. */
+    min-height: 192px;
+  }
+}
